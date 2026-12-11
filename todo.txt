@@ -1,0 +1,9 @@
+(A) Inspect upstream HakuNeko engine startup (src/web/mjs/HakuNeko.mjs) and document method mapping for 7 RPC calls in docs/worklogs/ +engine @research
+(A) Create minimal Electron/Node spike experiment to initialize HakuNeko and verify single connector execution (e.g. MangaDex search) in daemon/experiments/spike.js +experiment @engine
+(B) Implement HakuNeko adapter wrapper in daemon/src/adapter.js normalizing connector, manga, and chapter calls with POJO sanitization +adapter @daemon
+(B) Implement JSON-RPC 2.0 WebSocket server on 0.0.0.0:9876 with request-response correlation and error envelopes in daemon/src/rpc_server.js +rpc @daemon
+(B) Implement RPC dispatch handlers for getConnectors, updateConnector, getMangas, searchManga, getMangaFromURI, getChapters, getPages in daemon/src/handlers.js +rpc @daemon
+(C) Implement Electron main process bootstrap with hidden BrowserWindow and Xvfb flags in daemon/src/index.js +bootstrap @daemon
+(C) Implement deploy/Dockerfile.daemon with multi-stage dynamic clone of manga-download/hakuneko (HAKUNEKO_REF arg), Xvfb, and xvfb-run entrypoint +docker @deploy
+(D) Write automated WebSocket RPC test suite in daemon/tests/test_rpc.py to validate all 7 RPC methods against the daemon +test @daemon
+(D) Execute end-to-end container verification using wscat/test script and document results in docs/worklogs/ +verify @deploy

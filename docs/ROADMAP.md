@@ -3,7 +3,6 @@
 > **Goal:** Build a multi-user, self-hosted web service consuming HakuNeko's 1,200+ connectors via a zero-fork dynamic container build, integrated with Traefik, SQLite3 WAL, and homelab media servers.
 >
 > **Stack:** FastAPI + UV + SQLite3 WAL (Backend) · React + TanStack (Frontend) · Headless Scraper Daemon (Xvfb + Upstream HakuNeko) · Traefik v3 (`appctl`)
-> **Non-Goal**: 
 
 ---
 
